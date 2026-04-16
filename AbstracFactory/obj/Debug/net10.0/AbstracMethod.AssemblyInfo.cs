@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AbstracMethod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d188291b3f30331ccba549c408010f6d562cc55")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9429a627293bf61ce880265bb7d4f9e5d5ae4c11")]
 [assembly: System.Reflection.AssemblyProductAttribute("AbstracMethod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AbstracMethod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

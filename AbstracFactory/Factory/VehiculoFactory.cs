@@ -17,6 +17,7 @@ namespace AbstracMethod.Factory
             transporte.start();
             transporte.stop();
             transporte.arrancar();
+            return transporte;
         }
     }
 }

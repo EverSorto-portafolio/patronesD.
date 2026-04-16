@@ -4,7 +4,7 @@ using System.Text;
 
 namespace AbstracMethod.producto
 {
-    internal class Carro : ITransporte
+    public  class Carro : ITransporte
     {
         public void arrancar()
         {
