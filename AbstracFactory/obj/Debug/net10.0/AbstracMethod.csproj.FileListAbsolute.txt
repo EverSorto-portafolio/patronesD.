@@ -1,0 +1,14 @@
+D:\AbstracFactory\AbstracFactory\bin\Debug\net10.0\AbstracMethod.exe
+D:\AbstracFactory\AbstracFactory\bin\Debug\net10.0\AbstracMethod.deps.json
+D:\AbstracFactory\AbstracFactory\bin\Debug\net10.0\AbstracMethod.runtimeconfig.json
+D:\AbstracFactory\AbstracFactory\bin\Debug\net10.0\AbstracMethod.dll
+D:\AbstracFactory\AbstracFactory\bin\Debug\net10.0\AbstracMethod.pdb
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.GeneratedMSBuildEditorConfig.editorconfig
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.AssemblyInfoInputs.cache
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.AssemblyInfo.cs
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.csproj.CoreCompileInputs.cache
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.dll
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\refint\AbstracMethod.dll
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.pdb
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\AbstracMethod.genruntimeconfig.cache
+D:\AbstracFactory\AbstracFactory\obj\Debug\net10.0\ref\AbstracMethod.dll
