@@ -1,16 +1,14 @@
-﻿using AbstracMethod.Factory;
+﻿// tengo que crear el objero que voy a realizar el test 
 
-VehiculoFactory trasnprote;
+using AbstracMethod.AplicarFactory;
+using AbstracMethod.Factory;
+using AbstracMethod.Interfaz;
 
-//  llega un pedido para repartir en san salvador 
+TransporteFactory transporte;
+transporte = new MototaxiFactory();
 
-trasnprote = new MotoFactory();
-trasnprote.selecionar();
-Console.WriteLine
-    ("se define el tipo como" + trasnprote.GetType());
+// ya tengo un objeto con el cual vamos a poder devolver un tipo de transporte 
 
-// quiero que me lleve esta caja pesada al la monta;a 
-trasnprote = new CarroFactory();
-trasnprote.selecionar();
-Console.WriteLine
-    ("se define el tipo como" + trasnprote.GetType());
+IVehiculo transporteSelecioando = transporte.SelecionarVeiculo();
+          transporte.accionesRealizadasEnElVeiculo();
+Console.WriteLine(transporte.GetType());
