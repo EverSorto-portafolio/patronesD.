@@ -1,0 +1,15 @@
+D:\AbstracFactory\AFRetroAlimentacion\bin\Debug\net10.0\AFRetroAlimentacion.exe
+D:\AbstracFactory\AFRetroAlimentacion\bin\Debug\net10.0\AFRetroAlimentacion.deps.json
+D:\AbstracFactory\AFRetroAlimentacion\bin\Debug\net10.0\AFRetroAlimentacion.runtimeconfig.json
+D:\AbstracFactory\AFRetroAlimentacion\bin\Debug\net10.0\AFRetroAlimentacion.dll
+D:\AbstracFactory\AFRetroAlimentacion\bin\Debug\net10.0\AFRetroAlimentacion.pdb
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.GeneratedMSBuildEditorConfig.editorconfig
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.AssemblyInfoInputs.cache
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.AssemblyInfo.cs
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.csproj.CoreCompileInputs.cache
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.sourcelink.json
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.dll
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\refint\AFRetroAlimentacion.dll
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.pdb
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\AFRetroAlimentacion.genruntimeconfig.cache
+D:\AbstracFactory\AFRetroAlimentacion\obj\Debug\net10.0\ref\AFRetroAlimentacion.dll
