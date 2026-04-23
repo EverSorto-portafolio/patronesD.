@@ -4,7 +4,12 @@ using System.Text;
 
 namespace AFRetroAlimentacion.Reglas
 {
-    internal interface Acciones
+    public  interface IAcciones
     {
+        public void Habla();
+        public void Movimiento();
+        public void Comida();
+
+
     }
 }

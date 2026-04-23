@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AFRetroAlimentacion")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+18775fac5114ef859aa2a5890c0e2ca43024f60b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e4c1725ffaae27146e3226308b238245f0e1917")]
 [assembly: System.Reflection.AssemblyProductAttribute("AFRetroAlimentacion")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AFRetroAlimentacion")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
